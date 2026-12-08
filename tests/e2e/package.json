@@ -1,0 +1,12 @@
+{
+  "name": "timetable-e2e",
+  "private": true,
+  "type": "module",
+  "description": "Browser-Tests der Wochenansicht. Nutzt einen installierten Browser (E2E_BROWSER=chrome|msedge).",
+  "scripts": {
+    "test": "node --test ."
+  },
+  "devDependencies": {
+    "playwright-core": "1.56.1"
+  }
+}

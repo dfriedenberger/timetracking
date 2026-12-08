@@ -1,12 +1,9 @@
-version: "3.9"  # optional since v1.27.0
 services:
   web:
-    image: frittenburger/timetable:0.0.1
+    build: .
+    image: frittenburger/timetable:0.0.2
     ports:
       - "8888:8080"
     volumes:
       - ./data:/app/data
-    restart:
-      always
-    
-
+    restart: always
