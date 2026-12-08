@@ -5,7 +5,7 @@ COPY htdocs/package.json htdocs/package-lock.json ./
 RUN npm ci --omit=dev
 
 # Stufe 2: Laufzeit (FastAPI liefert API und statisches Frontend aus)
-FROM python:3.10-alpine
+FROM python:3.15-alpine
 WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
