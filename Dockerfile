@@ -1,5 +1,5 @@
 # Stufe 1: Frontend-Abhängigkeiten (Vue, Chart.js, Icons) reproduzierbar aus dem Lockfile
-FROM node:22-alpine AS frontend
+FROM node:26-alpine AS frontend
 WORKDIR /build
 COPY htdocs/package.json htdocs/package-lock.json ./
 RUN npm ci --omit=dev
